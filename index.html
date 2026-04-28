@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aura Learning - AI-Powered Education for Everyone</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                    },
+                    colors: {
+                        primary: '#4F46E5', // Indigo 600
+                        secondary: '#10B981', // Emerald 500
+                        dark: '#111827',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #0f172a; color: #f8fafc; overflow-x: hidden; }
+        .gradient-text {
+            background: linear-gradient(to right, #818cf8, #34d399);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .hero-glow {
+            position: absolute;
+            top: 20%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(79, 70, 229, 0.15) 0%, rgba(15, 23, 42, 0) 70%);
+            z-index: -1;
+            border-radius: 50%;
+            filter: blur(40px);
+        }
+        .glass-card {
+            background: rgba(30, 41, 59, 0.5);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .animate-fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+            transform: translateY(20px);
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .delay-100 { animation-delay: 100ms; }
+        .delay-200 { animation-delay: 200ms; }
+        .delay-300 { animation-delay: 300ms; }
+    </style>
+</head>
+<body class="antialiased min-h-screen flex flex-col relative">
+    <div class="hero-glow"></div>
+
+    <nav class="container mx-auto px-6 py-6 flex justify-between items-center relative z-10">
+        <div class="text-2xl font-bold tracking-tighter text-white flex items-center gap-2">
+            <svg class="w-8 h-8 text-primary" fill="currentColor" viewBox="0 0 20 20"><path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 8.56l-1.65.708a1 1 0 00-.59 1.488l2 3A1 1 0 004 14h.184l2.404 3.846a.5.5 0 00.846-.432l-.462-4.153L9 14.168v1.854a1 1 0 00.5.866l3 1.5a1 1 0 001-.001l3-1.5a1 1 0 00.5-.866v-1.854l2.038-.873a.5.5 0 00.28-.426v-1.127a.5.5 0 00-.5-.5H18.4l1.246-.534a1 1 0 000-1.838l-7-3A1 1 0 0010.394 6.8zM15 13.5v2.854l-2 1v-2.188l2-1.666z"/></svg>
+            Aura<span class="text-gray-400 font-medium">Learning</span>
+        </div>
+        <div class="hidden md:flex space-x-8 text-sm font-medium text-gray-300">
+            <a href="#features" class="hover:text-white transition-colors">Platform</a>
+            <a href="#about" class="hover:text-white transition-colors">Mission</a>
+            <a href="#contact" class="hover:text-white transition-colors">Contact</a>
+        </div>
+        <div>
+            <a href="#contact" class="px-5 py-2.5 rounded-full bg-primary/10 text-primary hover:bg-primary/20 border border-primary/20 transition-all font-medium text-sm">Get Early Access</a>
+        </div>
+    </nav>
+
+    <main class="flex-grow container mx-auto px-6 pt-20 pb-32 flex flex-col items-center justify-center text-center relative z-10">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full glass-card text-xs font-medium text-gray-300 mb-8 animate-fade-in-up">
+            <span class="w-2 h-2 rounded-full bg-secondary animate-pulse"></span>
+            Private Beta Now Open for Educators
+        </div>
+        
+        <h1 class="text-5xl md:text-7xl font-bold tracking-tight mb-6 animate-fade-in-up delay-100 max-w-4xl leading-tight">
+            Personalized Education, <br class="hidden md:block">
+            Powered by <span class="gradient-text">Adaptive AI</span>
+        </h1>
+        
+        <p class="text-lg md:text-xl text-gray-400 mb-10 max-w-2xl animate-fade-in-up delay-200">
+            Aura Learning uses advanced language models to create dynamic, individualized learning pathways that adapt to every student's pace, style, and curiosity.
+        </p>
+        
+        <div class="flex flex-col sm:flex-row gap-4 animate-fade-in-up delay-300">
+            <a href="#features" class="px-8 py-4 rounded-full bg-primary text-white font-medium hover:bg-primary/90 transition-all shadow-lg shadow-primary/25">
+                Explore the Platform
+            </a>
+            <a href="#contact" class="px-8 py-4 rounded-full glass-card text-white font-medium hover:bg-gray-800 transition-all">
+                Partner With Us
+            </a>
+        </div>
+    </main>
+
+    <section id="features" class="py-24 bg-dark/50 border-y border-white/5 relative z-10">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4">Reimagining How We Learn</h2>
+                <p class="text-gray-400 max-w-2xl mx-auto">Our infrastructure is built on cutting-edge AI to provide real-time educational support without compromising privacy or pedagogy.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="glass-card p-8 rounded-2xl hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-12 h-12 rounded-lg bg-primary/20 flex items-center justify-center text-primary mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Adaptive Pathways</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Our models dynamically adjust curriculum difficulty and topic presentation based on real-time comprehension metrics.</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-12 h-12 rounded-lg bg-secondary/20 flex items-center justify-center text-secondary mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Socratic Tutoring</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Instead of just giving answers, our AI acts as a patient tutor, guiding students to discover solutions through critical thinking.</p>
+                </div>
+                
+                <div class="glass-card p-8 rounded-2xl hover:-translate-y-1 transition-transform duration-300">
+                    <div class="w-12 h-12 rounded-lg bg-purple-500/20 flex items-center justify-center text-purple-400 mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-3">Safe & Verified</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed">Built with strict guardrails to prevent hallucinations. All educational content generation is grounded in verified academic corpora.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 relative z-10">
+        <div class="container mx-auto px-6 max-w-4xl text-center">
+            <h2 class="text-3xl md:text-4xl font-bold mb-6">Our Mission</h2>
+            <p class="text-xl text-gray-400 leading-relaxed mb-8">
+                We believe that every student deserves a dedicated tutor. By leveraging state-of-the-art AI infrastructure, Aura Learning is democratizing access to high-quality, personalized education. We are currently scaling our infrastructure and seeking partnerships to bring this technology to institutions worldwide.
+            </p>
+        </div>
+    </section>
+
+    <footer class="border-t border-white/5 bg-dark/80 py-12 relative z-10">
+        <div class="container mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="flex items-center gap-2 text-xl font-bold">
+                <svg class="w-6 h-6 text-primary" fill="currentColor" viewBox="0 0 20 20"><path d="M10.394 2.08a1 1 0 00-.788 0l-7 3a1 1 0 000 1.84L5.25 8.051a.999.999 0 01.356-.257l4-1.714a1 1 0 11.788 1.838L7.667 9.088l1.94.831a1 1 0 00.787 0l7-3a1 1 0 000-1.838l-7-3zM3.31 8.56l-1.65.708a1 1 0 00-.59 1.488l2 3A1 1 0 004 14h.184l2.404 3.846a.5.5 0 00.846-.432l-.462-4.153L9 14.168v1.854a1 1 0 00.5.866l3 1.5a1 1 0 001-.001l3-1.5a1 1 0 00.5-.866v-1.854l2.038-.873a.5.5 0 00.28-.426v-1.127a.5.5 0 00-.5-.5H18.4l1.246-.534a1 1 0 000-1.838l-7-3A1 1 0 0010.394 6.8zM15 13.5v2.854l-2 1v-2.188l2-1.666z"/></svg>
+                Aura<span class="text-gray-400">Learning</span>
+            </div>
+            <div class="text-gray-500 text-sm">
+                &copy; <script>document.write(new Date().getFullYear())</script> Aura Learning Inc. All rights reserved.
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="text-gray-500 hover:text-white transition-colors">Privacy</a>
+                <a href="#" class="text-gray-500 hover:text-white transition-colors">Terms</a>
+                <a href="mailto:hello@auralearning.example.com" class="text-gray-500 hover:text-white transition-colors">Contact</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
